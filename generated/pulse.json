@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-29T15:35:27.656Z",
+  "syncedAt": "2026-11-30T19:16:48.075Z",
   "publicRepositories": 10,
   "latestRepository": {
     "repository": "br3h/toolgraph",
@@ -13,60 +13,60 @@
     "sha": "14dcc9fa00d1481203379ca4e5ff9ed1b9f19263",
     "timestamp": "2026-09-02T23:43:19.000Z"
   },
-  "recentCommits": 22,
+  "recentCommits": 15,
   "recentDays": 90,
-  "commitWindowStart": "2026-08-31T15:35:27.656Z",
+  "commitWindowStart": "2026-09-01T19:16:48.075Z",
   "recentSeries": [
     {
-      "start": "2026-08-31",
-      "commits": 22
+      "start": "2026-09-01",
+      "commits": 15
     },
     {
-      "start": "2026-09-07",
+      "start": "2026-09-08",
       "commits": 0
     },
     {
-      "start": "2026-09-14",
+      "start": "2026-09-15",
       "commits": 0
     },
     {
-      "start": "2026-09-21",
+      "start": "2026-09-22",
       "commits": 0
     },
     {
-      "start": "2026-09-28",
+      "start": "2026-09-29",
       "commits": 0
     },
     {
-      "start": "2026-10-05",
+      "start": "2026-10-06",
       "commits": 0
     },
     {
-      "start": "2026-10-12",
+      "start": "2026-10-13",
       "commits": 0
     },
     {
-      "start": "2026-10-19",
+      "start": "2026-10-20",
       "commits": 0
     },
     {
-      "start": "2026-10-26",
+      "start": "2026-10-27",
       "commits": 0
     },
     {
-      "start": "2026-11-02",
+      "start": "2026-11-03",
       "commits": 0
     },
     {
-      "start": "2026-11-09",
+      "start": "2026-11-10",
       "commits": 0
     },
     {
-      "start": "2026-11-16",
+      "start": "2026-11-17",
       "commits": 0
     },
     {
-      "start": "2026-11-23",
+      "start": "2026-11-24",
       "commits": 0
     }
   ],
