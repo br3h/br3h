@@ -65,10 +65,10 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="generated/pulse.svg#static">
   <source media="(prefers-reduced-motion: reduce)" srcset="generated/pulse-light.svg#static">
   <source media="(prefers-color-scheme: dark)" srcset="generated/pulse.svg">
-  <img src="generated/pulse-light.svg" width="100%" alt="10 public repositories. 15 unique public default-branch br3h-attributed commits in 90 days. Latest default-branch update br3h/toolgraph, 2026-09-02. Detected languages: TypeScript, PLpgSQL, JavaScript, CSS, Shell. Synced 2026-11-30T19:16:48.075Z.">
+  <img src="generated/pulse-light.svg" width="100%" alt="10 public repositories. 0 unique public default-branch br3h-attributed commits in 90 days. Latest default-branch update br3h/toolgraph, 2026-09-02. Detected languages: not reported. Synced 2026-12-02T02:35:18.437Z.">
 </picture>
 
-<sub><a href="https://github.com/br3h/toolgraph/commit/14dcc9fa00d1481203379ca4e5ff9ed1b9f19263">Latest update / 2026-09-02</a> · 15 scoped commits / 90 days · <a href="generated/pulse.json">Full dated snapshot</a></sub>
+<sub><a href="https://github.com/br3h/toolgraph/commit/14dcc9fa00d1481203379ca4e5ff9ed1b9f19263">Latest update / 2026-09-02</a> · 0 scoped commits / 90 days · <a href="generated/pulse.json">Full dated snapshot</a></sub>
 <!-- PULSE:END -->
 
 <!-- 06 / PUBLIC ACTIVITY -->
