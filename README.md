@@ -65,7 +65,7 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="generated/pulse.svg#static">
   <source media="(prefers-reduced-motion: reduce)" srcset="generated/pulse-light.svg#static">
   <source media="(prefers-color-scheme: dark)" srcset="generated/pulse.svg">
-  <img src="generated/pulse-light.svg" width="100%" alt="10 public repositories. 0 unique public default-branch br3h-attributed commits in 90 days. Latest default-branch update br3h/toolgraph, 2026-09-02. Detected languages: not reported. Synced 2026-12-09T21:03:40.725Z.">
+  <img src="generated/pulse-light.svg" width="100%" alt="10 public repositories. 0 unique public default-branch br3h-attributed commits in 90 days. Latest default-branch update br3h/toolgraph, 2026-09-02. Detected languages: not reported. Synced 2026-12-10T22:48:24.220Z.">
 </picture>
 
 <sub><a href="https://github.com/br3h/toolgraph/commit/14dcc9fa00d1481203379ca4e5ff9ed1b9f19263">Latest update / 2026-09-02</a> · 0 scoped commits / 90 days · <a href="generated/pulse.json">Full dated snapshot</a></sub>
